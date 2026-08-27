@@ -3,6 +3,24 @@
 
 __pycache__/
 
+# macOS
+.DS_Store
+
+# Holds the generated SEGMENTATION_API_KEY - never commit this
+vendors/cubicasa5k/.env
+
+# Pretrained weights - too large for a normal git push (>100MB GitHub hard
+# limit); setup.sh downloads this fresh instead of it being committed.
+vendors/cubicasa5k/model_best_val_loss_var.pkl
+
+# Generated test/inspection outputs, not source - and these are renders of
+# real floor plan data fed through during testing, not synthetic samples,
+# so they shouldn't end up in a public fork's history either way.
+vendors/cubicasa5k/smoke_test_output.png
+vendors/cubicasa5k/visualize_overlay.png
+vendors/cubicasa5k/visualize_stages.png
+vendors/cubicasa5k/visualize_metadata.json
+
 ### Vim ###
 # Swap
 [._]*.s[a-v][a-z]
